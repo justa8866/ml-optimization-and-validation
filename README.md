@@ -1,7 +1,5 @@
 # ML Optimization & Validation
 
-20 zadań z lekcji 19 kursu Data Science: funkcje straty, optymalizacja modeli i ocena jakości uczenia maszynowego w Pythonie.
-
 ## Zakres zadań
 
 | Zadania | Tematy |
